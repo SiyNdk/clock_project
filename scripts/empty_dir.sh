@@ -1,2 +1,2 @@
 #!/bin/bash
-rm -r /var/www/html/*
+rm -rf /var/www/html/*
