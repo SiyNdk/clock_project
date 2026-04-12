@@ -3,7 +3,7 @@ os: linux
 files:
   - source: /
     destination: /var/www/html
-git #hooks:
+#hooks:
 #  BeforeInstall:
 #    - location: scripts/empty_dir.sh
 #      timeout: 300
